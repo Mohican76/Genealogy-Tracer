@@ -1,0 +1,22 @@
+{
+  "name": "genealogy-tracer",
+  "version": "1.0.0",
+  "description": "Visual Genealogy Family Tree Tracer",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["genealogy", "family-tree", "ancestry"],
+  "author": "Gerald",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^4.2.0"
+  }
+}
